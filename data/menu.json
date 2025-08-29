@@ -1,0 +1,42 @@
+{
+  "sections": [
+    {
+      "title": "Starters & Pulutan",
+      "items": [
+        { "name": "Lumpiang Shanghai", "desc": "Crispy pork spring rolls, sweet chili", "price": 11 },
+        { "name": "Chicken Inasal Skewers", "desc": "Calamansi-lemongrass glaze", "price": 12, "tags": ["Gluten-Friendly"] },
+        { "name": "Pork Sisig", "desc": "Sizzling chopped pork, calamansi, chili", "price": 15, "tags": ["Spicy"] }
+      ]
+    },
+    {
+      "title": "Filipino Classics",
+      "items": [
+        { "name": "Chicken Adobo", "desc": "Soy-vinegar garlic braise, garlic rice", "price": 16, "tags": ["Signature"] },
+        { "name": "Sinigang na Baboy", "desc": "Tamarind sour soup, veggies, rice", "price": 17 },
+        { "name": "Kare-Kare", "desc": "Peanut stew, beef & vegetables, bagoong", "price": 19, "tags": ["Contains Peanuts"] }
+      ]
+    },
+    {
+      "title": "Noodles & Rice",
+      "items": [
+        { "name": "Pancit Bihon", "desc": "Stir-fried rice noodles, veg, calamansi", "price": 14 },
+        { "name": "Garlic Rice", "desc": "Sinangag — the essential side", "price": 4 }
+      ]
+    },
+    {
+      "title": "Veg & Seafood",
+      "items": [
+        { "name": "Laing (Vegan)", "desc": "Taro leaves in coconut cream, chilies", "price": 15, "tags": ["Vegan"] },
+        { "name": "Inihaw na Pusit", "desc": "Grilled squid, soy-calamansi dip", "price": 18, "tags": ["Gluten-Friendly"] }
+      ]
+    },
+    {
+      "title": "Desserts & Drinks",
+      "items": [
+        { "name": "Halo-Halo", "desc": "Shaved ice, ube, leche flan, toppings", "price": 10 },
+        { "name": "Ube Cheesecake", "desc": "Coconut crumble", "price": 9 },
+        { "name": "San Miguel (Pale/Light)", "desc": "Cold bottle", "price": 7 }
+      ]
+    }
+  ]
+}

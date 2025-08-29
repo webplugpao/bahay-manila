@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Bahay Manila</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Bahay<span>Manila</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+      <button class="btn ghost" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container grid-2">
+      <div>
+        <h1>Find Us</h1>
+        <p>123 Market St, Las Vegas, NV</p>
+        <p class="hours"><strong>Hours:</strong> Mon–Thu 11a–10p • Fri–Sat 11a–12a • Sun 10a–9p</p>
+        <div class="map-wrap">
+          <iframe class="map" title="Google Map" loading="lazy" allowfullscreen
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3217.026!2d-115.15!3d36.1699!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2zMzbinDEwJzExLjYiTiAxMTXCsDA5JzAwLjAiVw!5e0!3m2!1sen!2sus!4v000000"></iframe>
+        </div>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <form class="card form" action="https://formsubmit.co/your-email@example.com" method="POST">
+          <input type="hidden" name="_next" value="https://YOUR_GH_USERNAME.github.io/bahay-manila/thanks.html">
+          <input type="hidden" name="_captcha" value="false">
+          <div class="field"><label>Name</label><input name="name" required></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required></div>
+          <div class="field"><label>Message</label><textarea name="message" rows="5" required></textarea></div>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>Bahay Manila</h4></div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-meta">© <span id="year"></span> Bahay Manila.</div>
+    </div>
+  </footer>
+
+  <script defer src="js/nav.js"></script>
+  <script defer src="js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery | Bahay Manila</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Bahay<span>Manila</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a class="active" href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn ghost" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Handaan Gallery</h1>
+      <div class="gallery-grid" id="gallery">
+        <a href="assets/img/gallery-1.jpg" class="gl" data-lightbox><img src="assets/img/gallery-1.jpg" alt="Inihaw grill station"></a>
+        <a href="assets/img/gallery-2.jpg" class="gl" data-lightbox><img src="assets/img/gallery-2.jpg" alt="Pancit bihon platter"></a>
+        <a href="assets/img/gallery-3.jpg" class="gl" data-lightbox><img src="assets/img/gallery-3.jpg" alt="Halo-halo dessert"></a>
+        <a href="assets/img/gallery-4.jpg" class="gl" data-lightbox><img src="assets/img/gallery-4.jpg" alt="Karaoke night crowd"></a>
+        <a href="assets/img/gallery-5.jpg" class="gl" data-lightbox><img src="assets/img/gallery-5.jpg" alt="San Miguel + pulutan"></a>
+        <a href="assets/img/gallery-6.jpg" class="gl" data-lightbox><img src="assets/img/gallery-6.jpg" alt="Boodle fight on banana leaves"></a>
+        <a href="assets/img/gallery-7.jpg" class="gl" data-lightbox><img src="assets/img/gallery-7.jpg" alt="Ube desserts"></a>
+        <a href="assets/img/gallery-8.jpg" class="gl" data-lightbox><img src="assets/img/gallery-8.jpg" alt="Dining room ambience"></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>Bahay Manila</h4></div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-meta">© <span id="year"></span> Bahay Manila.</div>
+    </div>
+  </footer>
+
+  <script defer src="js/nav.js"></script>
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/modal.js"></script>
+</body>
+</html>

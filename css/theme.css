@@ -1,0 +1,78 @@
+/* Dark Mode */
+:root{color-scheme:light dark}
+
+.dark body, body.dark {
+  background:#0b0b0c;
+  color:#e9ecf1;
+}
+
+body.dark .section.alt {
+  background:#111218;
+}
+
+body.dark .card,
+body.dark .menu-section {
+  background:#121218;
+  border-color:#1f2129;
+}
+
+body.dark .site-nav a {
+  color:#e9ecf1;
+}
+
+body.dark .site-nav a.active,
+body.dark .site-nav a:hover {
+  background:#1a1b22;
+}
+
+body.dark .logo {
+  color:#fff;
+}
+
+body.dark .card-body {
+  color:#dbe1ea;
+}
+
+body.dark .footer-meta {
+  color:#9aa3ad;
+}
+
+body.dark input,
+body.dark textarea {
+  background:#0f1016;
+  border-color:#2a2d3a;
+  color:#e9ecf1;
+}
+
+body.dark .map-wrap {
+  box-shadow:none;
+}
+
+body.dark .modal-content {
+  background:#151824;
+  color:#e9ecf1;
+  border:1px solid #272a36;
+}
+
+/* Buttons — dark mode fixes */
+body.dark .btn {
+  background:#151824;
+  border-color:#2a2d3a;
+  color:#e9ecf1;
+}
+
+body.dark .btn.primary {
+  background:var(--brand);
+  border-color:var(--brand);
+  color:#fff;
+}
+
+body.dark .btn.ghost {
+  background:transparent;
+  border-color:#2a2d3a;
+  color:#e9ecf1;
+}
+
+body.dark .btn:hover {
+  filter:brightness(1.1);
+}

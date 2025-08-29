@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bahay Manila | Filipino Kitchen & Grill</title>
+  <meta name="description" content="Bahay Manila — Homestyle Filipino classics, street-food grills, and island-style drinks. Reserve a table or order online." />
+  <meta property="og:title" content="Bahay Manila | Filipino Kitchen & Grill" />
+  <meta property="og:description" content="Homestyle Filipino classics, street-food grills, and island-style drinks." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+  <div class="top-banner" id="specials-banner" aria-live="polite">
+    <span id="specials-text">Kumain na! Welcome to Bahay Manila</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Bahay<span>Manila</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn ghost" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-controls="site-nav" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <section class="hero"
+  style="background:url('assets/img/hero.jpg') center/cover no-repeat; --hero:url('assets/img/hero.jpg')">
+
+    <div class="overlay"></div>
+    <div class="container hero-inner">
+      <h1>Filipino Comfort • Fresh Off the Grill</h1>
+      <p>Adobo, sinigang, sisig, halo-halo — luto sa bahay, hataw sa sarap.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="menu.html">View Menu</a>
+        <a class="btn" href="reservations.html">Reserve a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>About Us</h2>
+        <p>
+          <strong>Bahay Manila</strong> brings the flavors of the Philippines to the neighborhood —
+          from family recipes to street-food favorites. Think calamansi, coconut, garlic rice,
+          and that perfect balance of tamis-asim-alat.
+        </p>
+        <ul class="bullets">
+          <li>Homestyle classics & inihaw (grilled) plates</li>
+          <li>Island cocktails • San Miguel • calamansi lemonades</li>
+          <li>Karaoke Thursdays • OPM DJ Fridays</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn" href="reservations.html">Book Now</a>
+          <a class="btn ghost" href="contact.html">Find Us</a>
+        </div>
+      </div>
+      <div>
+        <img class="rounded shadow" src="assets/img/interior.jpg" alt="Cozy Filipino restaurant interior with woven textures" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container card-grid">
+      <article class="card">
+        <img src="assets/img/dish-1.jpg" alt="Crispy pork sisig on sizzling plate" />
+        <div class="card-body">
+          <h3>Pork Sisig <span class="tag hot">Spicy</span></h3>
+          <p>Sizzling chopped pork, calamansi, chili — optional egg on top.</p>
+          <button class="btn small" data-modal-open data-modal-target="#dish1">Details</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/img/dish-2.jpg" alt="Chicken adobo with garlic rice" />
+        <div class="card-body">
+          <h3>Chicken Adobo <span class="tag">Signature</span></h3>
+          <p>Soy, vinegar, garlic — the national classic. Served with garlic rice.</p>
+          <button class="btn small" data-modal-open data-modal-target="#dish2">Details</button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/img/dish-3.jpg" alt="Kare-kare peanut stew with vegetables" />
+        <div class="card-body">
+          <h3>Kare-Kare <span class="tag">Contains Peanuts</span></h3>
+          <p>Rich peanut stew, beef & veggies, with house bagoong on the side.</p>
+          <button class="btn small" data-modal-open data-modal-target="#dish3">Details</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Dish Modals -->
+  <div class="modal" id="dish1" aria-hidden="true" role="dialog" aria-labelledby="dish1-title">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close" data-modal-close>×</button>
+      <h3 id="dish1-title">Pork Sisig</h3>
+      <p>Chopped pork with calamansi, onions, chili. Sizzling plate. <em>Allergens:</em> soy.</p>
+    </div>
+  </div>
+  <div class="modal" id="dish2" aria-hidden="true" role="dialog" aria-labelledby="dish2-title">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close" data-modal-close>×</button>
+      <h3 id="dish2-title">Chicken Adobo</h3>
+      <p>Classic soy-vinegar braise with garlic. Served with garlic rice. <em>Allergens:</em> soy.</p>
+    </div>
+  </div>
+  <div class="modal" id="dish3" aria-hidden="true" role="dialog" aria-labelledby="dish3-title">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close" data-modal-close>×</button>
+      <h3 id="dish3-title">Kare-Kare</h3>
+      <p>Peanut stew with beef & vegetables. Served with house bagoong. <em>Allergens:</em> peanuts, fish (bagoong).</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Bahay Manila</h4>
+        <p>Filipino kitchen • Street-food grills • Island cocktails</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="reservations.html">Reservations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-meta">© <span id="year"></span> Bahay Manila. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script defer src="js/nav.js"></script>
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/specials.js"></script>
+  <script defer src="js/modal.js"></script>
+</body>
+</html>
